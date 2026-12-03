@@ -1,7 +1,7 @@
 import 'package:drift/drift.dart';
 
 @DataClassName('EventRow')
-class Events extends Table{
+class Events extends Table {
   TextColumn get id => text()();
   TextColumn get name => text()();
   DateTimeColumn get startsAt => dateTime()();

@@ -7,6 +7,6 @@ final sl = GetIt.instance;
 
 Future<void> configureDependencies() async {
   sl.registerLazySingleton<AppDatabase>(
-        () => AppDatabase(driftDatabase(name: 'gate_pass')),
+    () => AppDatabase(driftDatabase(name: 'gate_pass')),
   );
 }
